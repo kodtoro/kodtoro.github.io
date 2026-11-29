@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ködtörő – szokásépítés és leszokás egy gótikus sci-fi világban</title>
+<meta name="description" content="A Ködtörő ingyenes szokásépítő és leszokást segítő Android-alkalmazás. A valódi napjaid építik fel az erődöt, és nyitják meg egy 28 fejezetes történet részeit. Reklám és regisztráció nélkül.">
+<meta property="og:title" content="Ködtörő – szokásépítés és leszokás">
+<meta property="og:description" content="Minden jó napoddal erősebb a Bástya. Ingyenes szokásépítő és leszokást segítő társ Androidra.">
+<meta property="og:image" content="kepek/megosztas.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hu_HU">
+<meta name="theme-color" content="#110d12">
+<link rel="alternate" hreflang="hu" href="https://kodtoro.github.io/">
+<link rel="alternate" hreflang="en" href="https://kodtoro.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://kodtoro.github.io/en/">
+<link rel="icon" href="kepek/ikon.png">
+<link rel="stylesheet" href="stilus.css">
+<script>
+/* Nyelv: aki még nem választott, és a böngészője nem magyar, az angol oldalra kerül. */
+(function () {
+  try {
+    var v = localStorage.getItem("kt-site-lang");
+    var l = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+    if (v === "en" || (!v && l && !/^hu\b/i.test(l))) location.replace("en/");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+
+<header class="fejlec">
+  <div class="bel">
+    <a class="logo" href="#"><img src="kepek/ikon.png" alt="">Ködtörő</a>
+    <nav class="menu">
+      <a href="#hogyan">Hogyan működik?</a>
+      <a href="#funkciok">Funkciók</a>
+      <a href="#vilag">A világ</a>
+      <a href="#gyik">Kérdések</a>
+    </nav>
+    <a class="nyelv" href="en/" lang="en" hreflang="en" data-lang="en" title="English version">EN</a>
+    <a class="gomb fo kicsi" href="https://play.google.com/store/apps/details?id=hu.kodtoro.app">Letöltés</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="bel">
+    <h1>Ködtörő</h1>
+    <p class="szlogen">Minden jó napoddal erősebb a Bástya.</p>
+    <p class="lead">Szokásépítő és leszokást segítő társ egy gótikus sci-fi világban. Amit a valóságban megteszel – megiszol egy pohár vizet, elmész sétálni, kibírsz egy nehéz pillanatot –, abból épül fel az erőd a Köd fölött, és abból bontakozik ki a történet.</p>
+    <div class="gombsor">
+      <a class="gomb fo" href="https://play.google.com/store/apps/details?id=hu.kodtoro.app">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.4-9.2c.5-.3.5-1 0-1.3L5.2 2.1C4.7 1.8 4 2.2 4 2.8z"/></svg>
+        Ingyen a Google Playen
+      </a>
+      <a class="gomb masod" href="#hogyan">Hogyan működik?</a>
+    </div>
+    <div class="jelvenyek">
+      <span>Reklám nélkül</span><span>Regisztráció nélkül</span><span>Az adataid a telefonodon maradnak</span><span>Magyarul és angolul</span>
+    </div>
+  </div>
+</section>
+
+<section class="szakasz" id="hogyan">
+  <div class="bel kozep">
+    <h2>A napjaid építik az erődöt</h2>
+    <p class="bevezeto">Egy új szokás az első héten még lelkesít, a harmadikon már csak egy pipa a listán. A Ködtörő építkezéssé és történetté alakítja a napjaidat, hogy holnap is legyen miért visszatérned.</p>
+    <div class="lepesek" style="text-align:left">
+      <div class="lepes"><div class="szam">1</div><h3>Éled a napodat</h3><p>Megiszod a vizet, elmész futni, időben lefekszel, kibírsz egy nehéz pillanatot. Hogy mi számít jó napnak, azt te döntöd el.</p></div>
+      <div class="lepes"><div class="szam">2</div><h3>Épül a Bástya</h3><p>Minden teljesített szokásból nyersanyag és morál lesz. Ebből erősödnek a falak, ebből épülnek az épületek, és ettől költöznek új lakók az állomásra.</p></div>
+      <div class="lepes"><div class="szam">3</div><h3>Kibontakozik a történet</h3><p>A haladásod nyitja meg a Krónika fejezeteit. A döntéseidnek súlya van: a szereplők emlékeznek rájuk.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="szakasz sotet" id="funkciok">
+  <div class="bel">
+    <div class="ketto">
+      <div>
+        <h2>Minden nap</h2>
+        <p class="bevezeto">Naponta néhány perc. Nem kötelesség, hanem egy hely, ahová jó visszatérni.</p>
+        <ul class="lista">
+          <li><b>Mai szolgálat:</b> a saját szokásaid, sorozatokkal és tartaléknapokkal, hogy egy kihagyott nap ne rontson el mindent.</li>
+          <li><b>Reggeli és esti rutin,</b> napiparancs és a Három jó dolog napló.</li>
+          <li><b>Füstmentes idő,</b> megspórolt pénz és el nem szívott cigaretták – ha a leszokás is a célod.</li>
+          <li><b>Emlékeztetők,</b> állítható betűméret, négy színvilág és kezdőképernyő-widget.</li>
+        </ul>
+      </div>
+      <div class="kep"><img src="kepek/erod.webp" alt="A Bástya festett képe a hegycsúcson, a Köd fölött" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="szakasz">
+  <div class="bel">
+    <div class="ketto fordit">
+      <div>
+        <h2>Ha nehéz a pillanat</h2>
+        <p class="bevezeto">A sóvárgás olyan, mint egy hullám: felcsap, aztán elcsendesedik. Ilyenkor nem kell egyedül átvészelned.</p>
+        <ul class="lista">
+          <li><b>„Nehéz pillanat?”</b> – egy gomb, amely végigkísér a hullámon, és megmutatja, hogy el fog múlni.</li>
+          <li><b>Légzőgyakorlatok és rövid játékok,</b> hogy a kezed és a gondolataid is mással legyenek elfoglalva.</li>
+          <li><b>Kiváltóhelyzet-napló,</b> amelyből kiderül, mikor és miért jönnek a nehéz pillanatok.</li>
+          <li><b>Megbotlottál?</b> Nincs büntetés, és nem kell nulláról kezdened. Egy rövid átgondolás után ott folytatod, ahol abbahagytad.</li>
+        </ul>
+      </div>
+      <div class="kep"><img src="kepek/kodjaro.webp" alt="Ködjáró, köpenyes alak a ködben" loading="lazy" style="max-width:380px;margin:0 auto"></div>
+    </div>
+  </div>
+</section>
+
+<section class="szakasz sotet">
+  <div class="bel kozep">
+    <h2>Több mint egy szokáslista</h2>
+    <p class="bevezeto">A Ködtörő igazi játék, de az erőforrásait mindig a valódi életed adja.</p>
+    <div class="racs" style="text-align:left">
+      <div class="fk"><div class="ikon">🏰</div><h3>Építsd újra a Bástyát</h3><p>Erősítsd meg a falakat, építsd fel az Ispotályt és a Jelzőtornyot, fogadj be lakókat, és verd vissza a hétfőnként érkező ködhullámokat.</p></div>
+      <div class="fk"><div class="ikon">🗺️</div><h3>Fedezd fel a völgyet</h3><p>Küldd felderítésre Corvin-57-et, az állomás öreg, rézből készült műszergömbjét, és állítsd helyre a térképet állomásról állomásra.</p></div>
+      <div class="fk"><div class="ikon">📜</div><h3>Olvasd a Krónikát</h3><p>Két felvonás, 28 fejezet, amelyek a haladásoddal együtt nyílnak meg. A döntéseid alakítják, mi történik a Bástyán és a nyugati telepen.</p></div>
+      <div class="fk"><div class="ikon">🌱</div><h3>Nem dohányzol? Semmi gond.</h3><p>A leszokást segítő rész egy kapcsolóval kikapcsolható. A szokásépítés önmagában is teljes játék.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="szakasz">
+  <div class="bel kozep">
+    <h2>Így néz ki</h2>
+    <p class="bevezeto">Öt fül: Ma, Bástya, Nyugalom, Krónika és Körlet.</p>
+  </div>
+  <div class="galeria">
+    <figure><img src="kepek/1_ma.webp" alt="A Ma fül képernyőképe" loading="lazy"><figcaption>A nap áttekintése</figcaption></figure>
+    <figure><img src="kepek/2_szokasok.webp" alt="A Mai szolgálat képernyőképe" loading="lazy"><figcaption>Szokások sorozatokkal</figcaption></figure>
+    <figure><img src="kepek/3_bastya.webp" alt="A Bástya fül képernyőképe" loading="lazy"><figcaption>A Bástya</figcaption></figure>
+    <figure><img src="kepek/5_kronika.webp" alt="A Krónika egy fejezete" loading="lazy"><figcaption>A Krónika</figcaption></figure>
+    <figure><img src="kepek/6_nyugalom.webp" alt="A Nyugalom fül képernyőképe" loading="lazy"><figcaption>Nyugalom</figcaption></figure>
+    <figure><img src="kepek/7_jatek.webp" alt="A Fényüteg játék" loading="lazy"><figcaption>Fényüteg</figcaption></figure>
+  </div>
+</section>
+
+<section class="szakasz sotet" id="vilag">
+  <div class="bel">
+    <div class="kozep">
+      <h2>Üdv az 57-es állomáson!</h2>
+      <p class="bevezeto">A Széthullás után a kolóniák magukra maradtak, a völgyeket pedig elnyelte a lila Köd, amely felerősíti a sóvárgást és a feladás gondolatát. A Köd fölött, egy hegycsúcson áll a Bástya. Te vagy az új parancsnoka.</p>
+    </div>
+    <div class="szereplok">
+      <div class="szereplo"><img src="kepek/corvin.webp" alt="Corvin-57" loading="lazy"><div><h3>Corvin-57</h3><p>Az állomás öreg, rézből készült műszergömbje. Felderít, számol, emlékeztet, és semmit sem felejt el.</p></div></div>
+      <div class="szereplo"><img src="kepek/dask.webp" alt="Dask őrmester" loading="lazy"><div><h3>Dask őrmester</h3><p>Veterán, aki látta már leomlani a falakat, és azt is, hogyan épülnek újra.</p></div></div>
+      <div class="szereplo"><img src="kepek/mara.webp" alt="Mara nővér" loading="lazy"><div><h3>Mara nővér</h3><p>Az állomás ápolója. Tudja, hogy a gyógyulás útja sosem egyenes.</p></div></div>
+      <div class="szereplo"><img src="kepek/ezra.webp" alt="Ezra, a kertész" loading="lazy"><div><h3>Ezra</h3><p>A kertész, akinek a kertje a te jó napjaidból nő ki a hegycsúcson.</p></div></div>
+      <div class="szereplo"><img src="kepek/fenn.webp" alt="Fenn, az írnok" loading="lazy"><div><h3>Fenn</h3><p>Fiatal írnok, aki mindent feljegyez, ami a Bástyán történik.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="szakasz" id="adatok">
+  <div class="bel">
+    <div class="pajzs">
+      <div>
+        <h2>Az adataid a tieid</h2>
+        <p class="bevezeto" style="margin:0">A szokásaid és a leszokásod története csak rád tartozik. Ezért a Ködtörő minden adatot a telefonodon tárol.</p>
+      </div>
+      <div>
+        <ul class="lista" style="margin:0">
+          <li>Nincs fiók, regisztráció, reklám és követés.</li>
+          <li>Az app nem kér internet-engedélyt, és semmit sem küld el a fejlesztőnek.</li>
+          <li>Telefoncserénél fájlba mentheted az állást, vagy használhatod az Android saját biztonsági mentését.</li>
+        </ul>
+        <p class="kis" style="margin-top:14px">Részletek az <a href="adatvedelem.html">adatvédelmi tájékoztatóban</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="szakasz sotet" id="gyik">
+  <div class="bel">
+    <h2 class="kozep" style="text-align:center;margin-bottom:24px">Gyakori kérdések</h2>
+    <div class="gyik">
+      <details><summary>Tényleg ingyenes?</summary><p>Igen. A Ködtörő ingyenesen letölthető, reklám és előfizetés nélkül, és a Krónika első két felvonása is benne van.</p></details>
+      <details><summary>Kell hozzá internet vagy fiók?</summary><p>Nem. Az app teljesen a telefonodon működik, regisztráció és internetkapcsolat nélkül.</p></details>
+      <details><summary>Nem dohányzom. Nekem is való?</summary><p>Igen. A leszokást segítő részt a beállításokban kikapcsolhatod, és ezután a Ködtörő tisztán szokásépítő társként működik.</p></details>
+      <details><summary>Mi történik, ha megbotlom?</summary><p>Semmi sem omlik össze. Az épületeid megmaradnak, a sorozataidat tartaléknapok védik, a füstmentes időnél pedig a korábbi és az új számlálód is látszik. Egy rövid átgondolás után ott folytatod, ahol abbahagytad.</p></details>
+      <details><summary>Ez orvosi alkalmazás?</summary><p>Nem. A Ködtörő motivációs és önsegítő társ, nem orvostechnikai eszköz. Ha egészségügyi tanácsra vagy kezelésre van szükséged, fordulj orvoshoz vagy gyógyszerészhez.</p></details>
+      <details><summary>Milyen telefonon fut?</summary><p>Android 8.0-s vagy újabb rendszeren. Az app magyarul és angolul is használható, és 18 év felettieknek készült.</p></details>
+      <details><summary>Mi lesz az adataimmal, ha telefont cserélek?</summary><p>A Körlet fülön fájlba mentheted a teljes állást, és az új telefonon visszatöltheted. Ha be van kapcsolva az Android biztonsági mentése, a rendszer magától is átviheti az adataidat.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="szakasz zaro">
+  <div class="bel">
+    <h2>A Bástya várja a parancsnokát</h2>
+    <p class="bevezeto" style="margin:0 auto 26px">Kezdd egyetlen szokással. A többit napról napra építjük fel, a Köd fölött.</p>
+    <a class="gomb fo" href="https://play.google.com/store/apps/details?id=hu.kodtoro.app">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.4-9.2c.5-.3.5-1 0-1.3L5.2 2.1C4.7 1.8 4 2.2 4 2.8z"/></svg>
+      Ingyenes letöltés
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="bel">
+    <div class="nyilatkozat" style="margin-bottom:36px">
+      <b>Egészségügyi tájékoztató.</b> A Ködtörő motivációs és önsegítő alkalmazás, nem orvostechnikai eszköz. Nem alkalmas betegségek diagnosztizálására, kezelésére, gyógyítására vagy megelőzésére, és nem helyettesíti az orvos, a gyógyszerész vagy más egészségügyi szakember tanácsát. Az appban látható egészségügyi mérföldkövek csak tájékoztató jellegűek. Közvetlen veszély vagy sürgős rosszullét esetén hívd a 112-t.
+    </div>
+    <div class="oszlopok">
+      <div>
+        <h3>Ködtörő</h3>
+        <p>Szokásépítő és leszokást segítő társ Androidra.</p>
+        <p>Csomagazonosító: hu.kodtoro.app</p>
+      </div>
+      <div>
+        <h3>Impresszum</h3>
+        <p>Fejlesztő: Paprika Donát (magánszemély)</p>
+        <p>Ország: Magyarország</p>
+        <p>E-mail: <a href="mailto:futokacsa007@gmail.com">futokacsa007@gmail.com</a></p>
+      </div>
+      <div>
+        <h3>Tudnivalók</h3>
+        <p><a href="adatvedelem.html">Adatvédelmi tájékoztató</a></p>
+        <p><a href="https://play.google.com/store/apps/details?id=hu.kodtoro.app">A Ködtörő a Google Playen</a></p>
+        <p>Korhatár: 18+</p>
+        <p><a href="en/" lang="en" hreflang="en" data-lang="en">English version</a></p>
+      </div>
+    </div>
+    <div class="also">
+      © 2026 Paprika Donát. Minden jog fenntartva. Ez az oldal nem használ sütiket, analitikát és követő eszközöket. A Google Play és a Google Play logó a Google LLC védjegye. Az Android a Google LLC védjegye.
+    </div>
+  </div>
+</footer>
+
+<script>
+/* A nyelvválasztás megjegyzése (csak ebben a böngészőben). */
+document.querySelectorAll("[data-lang]").forEach(function (a) {
+  a.addEventListener("click", function () { try { localStorage.setItem("kt-site-lang", a.getAttribute("data-lang")); } catch (e) {} });
+});
+</script>
+</body>
+</html>
