@@ -121,7 +121,7 @@ p{margin:0 0 14px}
 .nyilatkozat{background:#1d1418;border-left:3px solid var(--bibor);padding:18px 22px;border-radius:0 12px 12px 0;color:#d8ccbb;font-size:15.5px}
 .nyilatkozat b{color:#fff3dc}
 footer{background:#0b080c;border-top:1px solid var(--vonal);padding:50px 0 40px;color:var(--halvany);font-size:15px}
-footer .oszlopok{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px;margin-bottom:28px}
+footer .oszlopok{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;margin-bottom:28px}
 @media(max-width:760px){footer .oszlopok{grid-template-columns:1fr}}
 footer h3{font-size:15px;margin-bottom:10px}
 footer p{margin:0 0 6px}
